@@ -1,0 +1,6 @@
+﻿pandas
+openpyxl
+SQLAlchemy
+PyMySQL
+python-dotenv
+cryptography
